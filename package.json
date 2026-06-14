@@ -1,0 +1,13 @@
+{
+  "name": "wallace-kitchen-hazard-detective",
+  "version": "1.0.0",
+  "description": "市监局突击检查食品安全隐患排查游戏",
+  "main": "index.js",
+  "scripts": {
+    "build": "cocos build --platform web",
+    "dev": "cocos run --platform web"
+  },
+  "keywords": ["game", "cocos-creator", "education"],
+  "author": "",
+  "license": "MIT"
+}

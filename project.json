@@ -1,0 +1,21 @@
+{
+  "engine": "cocos-creator-js",
+  "packages": ["cocos-creator"],
+  "version": "1.0.0",
+  "name": "wallace-kitchen-hazard-detective",
+  "main": "index.js",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {},
+  "publishPath": "build",
+  "settings": {
+    "engine": "cocos-creator-ts",
+    "typescript": {
+      "enable": true,
+      "strict": true
+    },
+    "javaScript": {
+      "enableES6": true
+    }
+  }
+}

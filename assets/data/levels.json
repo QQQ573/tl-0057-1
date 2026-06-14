@@ -1,0 +1,311 @@
+{
+  "gameName": "华莱士后厨隐患排查",
+  "version": "1.0.0",
+  "levels": [
+    {
+      "id": 1,
+      "name": "原料储存区",
+      "description": "检查冷藏柜和原料存放区域的卫生情况",
+      "timeLimit": 120,
+      "backgroundImage": "textures/kitchen_level1",
+      "hotspots": [
+        {
+          "id": "hs_1_1",
+          "type": "rotated_rect",
+          "center": [280, 180],
+          "size": [100, 60],
+          "rotation": 15,
+          "violationType": "cleaning",
+          "description": "油槽边缘碳化物堆积",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_1_2",
+          "type": "rect",
+          "center": [520, 320],
+          "size": [120, 80],
+          "rotation": 0,
+          "violationType": "cross_contamination",
+          "description": "生熟砧板混放",
+          "orderRequired": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "id": 2,
+      "name": "炸制操作区",
+      "description": "检查炸制设备和操作规范",
+      "timeLimit": 100,
+      "backgroundImage": "textures/kitchen_level2",
+      "hotspots": [
+        {
+          "id": "hs_2_1",
+          "type": "rotated_rect",
+          "center": [350, 250],
+          "size": [90, 70],
+          "rotation": -20,
+          "violationType": "temperature",
+          "description": "炸油温度过高未监控",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_2_2",
+          "type": "rect",
+          "center": [180, 380],
+          "size": [80, 100],
+          "rotation": 0,
+          "violationType": "cleaning",
+          "description": "地漏盖缺失，积水未清理",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_2_3",
+          "type": "rotated_rect",
+          "center": [600, 150],
+          "size": [70, 50],
+          "rotation": 45,
+          "violationType": "cross_contamination",
+          "description": "半成品容器未密封",
+          "orderRequired": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "dis_2_1",
+          "position": [400, 300],
+          "type": "animation",
+          "animationName": "bubbling_oil"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "展示柜台",
+      "description": "检查展示柜和肯德基开放式展柜温度标签",
+      "timeLimit": 90,
+      "backgroundImage": "textures/kitchen_level3",
+      "hotspots": [
+        {
+          "id": "hs_3_1",
+          "type": "rotated_rect",
+          "center": [250, 180],
+          "size": [140, 90],
+          "rotation": -10,
+          "violationType": "temperature",
+          "description": "肯德基开放式展柜温度标签模糊",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_3_2",
+          "type": "rect",
+          "center": [480, 280],
+          "size": [100, 80],
+          "rotation": 0,
+          "violationType": "cleaning",
+          "description": "展示柜玻璃有污渍",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_3_3",
+          "type": "rotated_rect",
+          "center": [620, 400],
+          "size": [80, 60],
+          "rotation": 25,
+          "violationType": "temperature",
+          "description": "冷藏食品未按要求陈列",
+          "orderRequired": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "dis_3_1",
+          "position": [380, 250],
+          "type": "visual",
+          "description": "正常工作的温度显示屏"
+        },
+        {
+          "id": "dis_3_2",
+          "position": [550, 180],
+          "type": "visual",
+          "description": "整洁的柜台表面"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "清洗消毒区",
+      "description": "检查洗手池和清洁用品存放",
+      "timeLimit": 80,
+      "backgroundImage": "textures/kitchen_level4",
+      "hotspots": [
+        {
+          "id": "hs_4_1",
+          "type": "rect",
+          "center": [200, 220],
+          "size": [120, 90],
+          "rotation": 0,
+          "violationType": "cleaning",
+          "description": "洗手池堆放杂物",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_4_2",
+          "type": "rotated_rect",
+          "center": [400, 350],
+          "size": [100, 70],
+          "rotation": -15,
+          "violationType": "pest",
+          "description": "墙角有裂缝，疑似虫害痕迹",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_4_3",
+          "type": "rect",
+          "center": [580, 180],
+          "size": [90, 60],
+          "rotation": 0,
+          "violationType": "cross_contamination",
+          "description": "清洁工具未分类存放",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_4_4",
+          "type": "rotated_rect",
+          "center": [320, 480],
+          "size": [110, 80],
+          "rotation": 10,
+          "violationType": "cleaning",
+          "description": "地面油污未及时清理",
+          "orderRequired": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "dis_4_1",
+          "position": [150, 350],
+          "type": "animation",
+          "animationName": "dripping_faucet"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "综合检查",
+      "description": "全面检查后厨所有区域，限时挑战",
+      "timeLimit": 90,
+      "backgroundImage": "textures/kitchen_level5",
+      "hotspots": [
+        {
+          "id": "hs_5_1",
+          "type": "rect",
+          "center": [150, 150],
+          "size": [80, 60],
+          "rotation": 0,
+          "violationType": "temperature",
+          "description": "冷藏柜温度显示异常",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_5_2",
+          "type": "rotated_rect",
+          "center": [350, 250],
+          "size": [100, 80],
+          "rotation": 20,
+          "violationType": "cleaning",
+          "description": "操作台面有残渣",
+          "orderRequired": true
+        },
+        {
+          "id": "hs_5_3",
+          "type": "rotated_rect",
+          "center": [480, 320],
+          "size": [90, 70],
+          "rotation": 20,
+          "violationType": "cross_contamination",
+          "description": "原料容器未盖紧",
+          "orderRequired": true
+        },
+        {
+          "id": "hs_5_4",
+          "type": "rect",
+          "center": [620, 200],
+          "size": [70, 90],
+          "rotation": 0,
+          "violationType": "pest",
+          "description": "排水口未加装防虫网",
+          "orderRequired": false
+        },
+        {
+          "id": "hs_5_5",
+          "type": "rotated_rect",
+          "center": [280, 420],
+          "size": [120, 60],
+          "rotation": -25,
+          "violationType": "cleaning",
+          "description": "垃圾桶未带盖",
+          "orderRequired": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "dis_5_1",
+          "position": [250, 300],
+          "type": "visual",
+          "description": "正常工作的排风扇"
+        },
+        {
+          "id": "dis_5_2",
+          "position": [500, 150],
+          "type": "animation",
+          "animationName": "steam_effect"
+        },
+        {
+          "id": "dis_5_3",
+          "position": [400, 450],
+          "type": "visual",
+          "description": "整洁的地面"
+        }
+      ]
+    }
+  ],
+  "violationTypes": {
+    "cross_contamination": {
+      "name": "交叉污染",
+      "icon": "textures/icon_contamination",
+      "color": "#E53935",
+      "penalty": 5
+    },
+    "temperature": {
+      "name": "温度失控",
+      "icon": "textures/icon_temperature",
+      "color": "#FB8C00",
+      "penalty": 5
+    },
+    "cleaning": {
+      "name": "清洁缺失",
+      "icon": "textures/icon_cleaning",
+      "color": "#8E24AA",
+      "penalty": 5
+    },
+    "pest": {
+      "name": "虫害风险",
+      "icon": "textures/icon_pest",
+      "color": "#6D4C41",
+      "penalty": 5
+    }
+  },
+  "rectificationTemplate": {
+    "title": "食品安全隐患整改清单",
+    "items": [
+      "立即清理油槽边缘碳化物，使用专业清洁剂进行深度清洁",
+      "生熟食品分开处理，更换独立砧板并标注清楚",
+      "检查制冷设备温度显示器，确保冷藏温度低于4℃",
+      "联系专业消杀公司进行虫害防治",
+      "清理洗手池周边杂物，保持洗手设施清洁可用",
+      "地漏加装防虫网，及时清理地面油污和积水",
+      "食品容器确保密封，垃圾桶配备带盖款式",
+      "建立每日清洁消毒记录，规范员工操作流程"
+    ]
+  }
+}
